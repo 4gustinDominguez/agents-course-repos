@@ -1,0 +1,20 @@
+# agents-course-repos — monorepo-wide ignores
+# (nested .gitignore files inside each project still apply on top of this)
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Tooling caches
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Secrets / local state
+.env
+vocabulary.json
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

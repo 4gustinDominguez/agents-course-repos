@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+
+# Secrets / local state
+.env
+vocabulary.json
+
+# Editors / OS
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/

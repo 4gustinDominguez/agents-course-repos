@@ -1,0 +1,26 @@
+[project]
+name = "english-tutor-agent"
+version = "0.1.0"
+description = "A minimal ReAct agent built from scratch while studying Unit 1 of the Hugging Face Agents Course."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["huggingface_hub>=0.30"]
+
+[project.scripts]
+english-tutor = "tutor_agent.cli:main"
+
+[project.optional-dependencies]
+smolagents = ["smolagents>=1.26"]
+dev = ["ruff>=0.8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
