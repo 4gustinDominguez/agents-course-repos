@@ -140,8 +140,9 @@ python scripts/check_behavior.py --engine smol   # PASS — 4/4 (multi-turn: loo
 ```bash
 ollama pull llama3.2        # 3B — default model, runs fine on CPU
 
-git clone https://github.com/4gustinDominguez/english-tutor-agent.git
-cd english-tutor-agent
+# This project lives in the agents-course-repos monorepo:
+git clone https://github.com/4gustinDominguez/agents-course-repos.git
+cd agents-course-repos/english-tutor-agent
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e .                # loop engine
 pip install -e '.[smolagents]'  # + smolagents engine (optional extra)
