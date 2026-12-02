@@ -1,0 +1,7 @@
+# Secrets: the real .env holds OLLAMA_API_KEY. Never commit it.
+.env
+
+# Local tooling
+.venv/
+__pycache__/
+.pytest_cache/
