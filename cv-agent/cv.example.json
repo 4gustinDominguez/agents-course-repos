@@ -1,0 +1,51 @@
+{
+  "name": "Alex Example",
+  "profile": {
+    "es": "Ingeniero de software con 6 años de experiencia en backend y sistemas de datos. Me interesan los agentes de IA y la automatización.",
+    "en": "Software engineer with 6 years of experience in backend and data systems. I am interested in AI agents and automation."
+  },
+  "experience": [
+    {
+      "company": "Acme Data",
+      "role": { "es": "Ingeniero de backend senior", "en": "Senior backend engineer" },
+      "period": "2022-2026",
+      "highlights": {
+        "es": ["Diseñé una API de ingesta que procesa 2 millones de eventos al día", "Migré un monolito a servicios en Python y Docker"],
+        "en": ["Designed an ingestion API processing 2 million events per day", "Migrated a monolith to Python services on Docker"]
+      }
+    },
+    {
+      "company": "Initech Labs",
+      "role": { "es": "Desarrollador", "en": "Developer" },
+      "period": "2020-2022",
+      "highlights": {
+        "es": ["Automaticé informes de calidad de datos con SQL y Airflow"],
+        "en": ["Automated data quality reports with SQL and Airflow"]
+      }
+    }
+  ],
+  "education": [
+    {
+      "degree": { "es": "Grado en Ingeniería Informática", "en": "BSc in Computer Engineering" },
+      "institution": "Universidad Ejemplo",
+      "period": "2014-2018"
+    }
+  ],
+  "skills": {
+    "es": ["Python", "SQL", "Docker", "Airflow", "APIs REST"],
+    "en": ["Python", "SQL", "Docker", "Airflow", "REST APIs"]
+  },
+  "projects": [
+    {
+      "name": "english-tutor-agent",
+      "description": {
+        "es": "Agente ReAct sobre Ollama con herramientas de diccionario y vocabulario",
+        "en": "ReAct agent on Ollama with dictionary and vocabulary tools"
+      }
+    }
+  ],
+  "languages": {
+    "es": ["Español (nativo)", "Inglés (C1)"],
+    "en": ["Spanish (native)", "English (C1)"]
+  }
+}
