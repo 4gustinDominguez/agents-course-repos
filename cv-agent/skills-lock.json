@@ -1,0 +1,26 @@
+{
+  "skills": {
+    "hf-cli": {
+      "commit": "b6c2970abe68217cdca8236c92c1cb82cbb1b0c7",
+      "computedHash": "9eb8fccdad07261678273569cb0c8d45b50b94caadfee1b9728417712c62aaa4",
+      "skillPath": "skills/hf-cli/SKILL.md",
+      "source": "huggingface/skills",
+      "sourceType": "github"
+    },
+    "hf-mem": {
+      "commit": "b6c2970abe68217cdca8236c92c1cb82cbb1b0c7",
+      "computedHash": "fb5b717cf153074f58f5557f0cba3feadf80e3af6d387c68af66457a1bb7e7aa",
+      "skillPath": "skills/hf-mem/SKILL.md",
+      "source": "huggingface/skills",
+      "sourceType": "github"
+    },
+    "huggingface-datasets": {
+      "commit": "b6c2970abe68217cdca8236c92c1cb82cbb1b0c7",
+      "computedHash": "be979e085283148b152ea225c8608adcee5778a5b3023c5692619a0fdeb64ffa",
+      "skillPath": "skills/huggingface-datasets/SKILL.md",
+      "source": "huggingface/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
