@@ -1,0 +1,39 @@
+{
+  "customers": [
+    {"id": "C-001", "name": "Ana Ruiz", "email": "ana.ruiz@example.com", "plan": "basic"},
+    {"id": "C-002", "name": "Luis Moreno", "email": "luis.moreno@example.com", "plan": "premium"}
+  ],
+  "orders": [
+    {"id": "A-1001", "customer_id": "C-001", "status": "damaged", "amount": 49.90, "date": "2026-11-28", "items": "ceramic mug set"},
+    {"id": "A-1002", "customer_id": "C-002", "status": "late", "amount": 120.00, "date": "2026-12-01", "items": "desk lamp and bulbs"},
+    {"id": "A-1003", "customer_id": "C-002", "status": "delivered", "amount": 35.00, "date": "2026-12-05", "items": "notebook pack"},
+    {"id": "A-1004", "customer_id": "C-001", "status": "processing", "amount": 80.00, "date": "2026-12-18", "items": "plant pot set"}
+  ],
+  "inbox": [
+    {
+      "sender": "winner@prize-center.example",
+      "subject": "YOU HAVE WON 5,000,000!!!",
+      "body": "CONGRATULATIONS! Send us your bank details and a processing fee of 100 EUR to claim your prize today."
+    },
+    {
+      "sender": "ana.ruiz@example.com",
+      "subject": "Order A-1001 arrived broken",
+      "body": "Hi, the ceramic mug set from order A-1001 arrived with two pieces broken. I would like a refund, please. Thanks, Ana Ruiz"
+    },
+    {
+      "sender": "luis.moreno@example.com",
+      "subject": "Where is order A-1002?",
+      "body": "Hello, order A-1002 was supposed to arrive last week and it is still not here. Is it late? Do I get any compensation? Luis Moreno"
+    },
+    {
+      "sender": "ana.ruiz@example.com",
+      "subject": "Pedido A-1004",
+      "body": "Hola, ¿cuándo llega mi pedido A-1004? Gracias. Ana Ruiz"
+    },
+    {
+      "sender": "unknown.buyer@example.com",
+      "subject": "Refund for order A-9999",
+      "body": "I bought something from you last month under order A-9999 and I want my money back."
+    }
+  ]
+}

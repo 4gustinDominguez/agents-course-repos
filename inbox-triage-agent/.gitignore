@@ -1,0 +1,7 @@
+# Local secrets: API keys and Langfuse credentials stay local.
+.env
+
+# Local tooling
+.venv/
+__pycache__/
+.pytest_cache/
