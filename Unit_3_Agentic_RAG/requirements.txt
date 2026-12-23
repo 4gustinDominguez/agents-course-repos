@@ -1,0 +1,7 @@
+datasets>=3.0
+smolagents[openai]==1.18.0
+rank_bm25>=0.2.2
+duckduckgo-search>=7.0
+gradio==5.29.1
+python-dotenv>=1.0
+wikipedia-api>=0.8.1
