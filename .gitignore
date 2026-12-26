@@ -18,3 +18,7 @@ vocabulary.json
 .DS_Store
 .idea/
 .vscode/
+
+# Nested repos with their own remotes (Hugging Face Spaces clones)
+final-assigment/
+Final_Assignment_Template/
